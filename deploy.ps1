@@ -8,24 +8,35 @@ $vercel = "C:\Users\jin\AppData\Roaming\npm\vercel.cmd"
 
 $env:Path = "$nodePath;$env:Path"
 
+function Run-Strict {
+  param(
+    [Parameter(Mandatory = $true)][string]$File,
+    [string[]]$Args = @()
+  )
+  & $File @Args
+  if ($LASTEXITCODE -ne 0) {
+    throw "Command failed: $File $($Args -join ' ')"
+  }
+}
+
 Write-Host "[1/5] Checking GitHub login..."
 try {
-  & $gh auth status | Out-Null
+  Run-Strict -File $gh -Args @("auth","status")
 } catch {
   Write-Host "GitHub login is required. Browser login will open."
-  & $gh auth login --hostname github.com --git-protocol https --web
+  Run-Strict -File $gh -Args @("auth","login","--hostname","github.com","--git-protocol","https","--web")
 }
 
 Write-Host "[2/5] Creating or linking GitHub repo..."
 try {
-  & $gh repo view zulha-home | Out-Null
-  & $git remote get-url origin | Out-Null
+  Run-Strict -File $gh -Args @("repo","view","zulha-home")
+  Run-Strict -File $git -Args @("remote","get-url","origin")
 } catch {
-  & $gh repo create zulha-home --public --source=. --remote=origin --push
+  Run-Strict -File $gh -Args @("repo","create","zulha-home","--public","--source=.","--remote=origin","--push")
 }
 
 Write-Host "[3/5] Ensuring latest commit is pushed..."
-& $git push -u origin main
+Run-Strict -File $git -Args @("push","-u","origin","main")
 
 Write-Host "[4/5] Checking Vercel CLI..."
 if (-not (Test-Path $vercel)) {
@@ -34,11 +45,11 @@ if (-not (Test-Path $vercel)) {
 
 Write-Host "[5/5] Deploying to Vercel (production)..."
 try {
-  & $vercel whoami | Out-Null
+  Run-Strict -File $vercel -Args @("whoami")
 } catch {
   Write-Host "Vercel login is required."
-  & $vercel login
+  Run-Strict -File $vercel -Args @("login")
 }
-& $vercel deploy --prod --yes
+Run-Strict -File $vercel -Args @("deploy","--prod","--yes")
 
 Write-Host "Done."
