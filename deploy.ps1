@@ -9,7 +9,12 @@ $vercel = "C:\Users\jin\AppData\Roaming\npm\vercel.cmd"
 $env:Path = "$nodePath;$env:Path"
 
 Write-Host "[1/5] Checking GitHub login..."
-& $gh auth status | Out-Null
+try {
+  & $gh auth status | Out-Null
+} catch {
+  Write-Host "GitHub login is required. Browser login will open."
+  & $gh auth login --hostname github.com --git-protocol https --web
+}
 
 Write-Host "[2/5] Creating or linking GitHub repo..."
 try {
@@ -28,6 +33,12 @@ if (-not (Test-Path $vercel)) {
 }
 
 Write-Host "[5/5] Deploying to Vercel (production)..."
+try {
+  & $vercel whoami | Out-Null
+} catch {
+  Write-Host "Vercel login is required."
+  & $vercel login
+}
 & $vercel deploy --prod --yes
 
 Write-Host "Done."
