@@ -205,6 +205,64 @@
   min-height: 18px;
 }
 
+.mg-game-geureol {
+  background: linear-gradient(180deg, #fff8fd, #fff5e8);
+  border-color: #e9b6cf;
+}
+
+.mg-geureol-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #ffd56a, #ff9ac1);
+  color: #5b2c3e;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.mg-geureol-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mg-geureol-card {
+  min-height: 110px;
+  padding: 10px 8px;
+  border: 1px solid #e1b4c7;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff5fb, #fff0dd);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.mg-geureol-card.is-revealed {
+  background: linear-gradient(180deg, #fffdf6, #ffeec9);
+}
+
+.mg-geureol-card.is-picked {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16);
+}
+
+.mg-geureol-card-mark {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.mg-geureol-card-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #5b5347;
+}
+
 @media (max-width: 768px) {
   #book-mini-games {
     margin-top: 16px;
@@ -215,6 +273,10 @@
   }
 
   .mg-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mg-geureol-board {
     grid-template-columns: 1fr;
   }
 }

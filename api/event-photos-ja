@@ -1,0 +1,17 @@
+[
+  { "id": "lecture-001", "title": "イベント写真 01", "description": "作家イベントの記録", "imageUrl": "/assets/1.jpg", "eventDate": "2026", "sortOrder": 1 },
+  { "id": "lecture-002", "title": "イベント写真 02", "description": "作家イベントの記録", "imageUrl": "/assets/2.jpg", "eventDate": "2026", "sortOrder": 2 },
+  { "id": "lecture-003", "title": "イベント写真 03", "description": "作家イベントの記録", "imageUrl": "/assets/3.jpg", "eventDate": "2026", "sortOrder": 3 },
+  { "id": "lecture-004", "title": "イベント写真 04", "description": "作家イベントの記録", "imageUrl": "/assets/4.jpg", "eventDate": "2026", "sortOrder": 4 },
+  { "id": "lecture-005", "title": "イベント写真 05", "description": "作家イベントの記録", "imageUrl": "/assets/5.jpg", "eventDate": "2026", "sortOrder": 5 },
+  { "id": "lecture-006", "title": "イベント写真 06", "description": "作家イベントの記録", "imageUrl": "/assets/6.jpg", "eventDate": "2026", "sortOrder": 6 },
+  { "id": "lecture-011", "title": "イベント写真 07", "description": "作家イベントの記録", "imageUrl": "/assets/11.jpg", "eventDate": "2026", "sortOrder": 7 },
+  { "id": "lecture-012", "title": "イベント写真 08", "description": "作家イベントの記録", "imageUrl": "/assets/12.jpg", "eventDate": "2026", "sortOrder": 8 },
+  { "id": "lecture-013", "title": "イベント写真 09", "description": "作家イベントの記録", "imageUrl": "/assets/13.jpg", "eventDate": "2026", "sortOrder": 9 },
+  { "id": "lecture-014", "title": "イベント写真 10", "description": "作家イベントの記録", "imageUrl": "/assets/14.jpg", "eventDate": "2026", "sortOrder": 10 },
+  { "id": "lecture-015", "title": "イベント写真 11", "description": "作家イベントの記録", "imageUrl": "/assets/15.jpg", "eventDate": "2026", "sortOrder": 11 },
+  { "id": "lecture-022", "title": "イベント写真 12", "description": "作家イベントの記録", "imageUrl": "/assets/22.jpg", "eventDate": "2026", "sortOrder": 12 },
+  { "id": "lecture-023", "title": "イベント写真 13", "description": "作家イベントの記録", "imageUrl": "/assets/23.jpg", "eventDate": "2026", "sortOrder": 13 },
+  { "id": "lecture-024", "title": "イベント写真 14", "description": "作家イベントの記録", "imageUrl": "/assets/24.jpg", "eventDate": "2026", "sortOrder": 14 },
+  { "id": "lecture-025", "title": "イベント写真 15", "description": "作家イベントの記録", "imageUrl": "/assets/25.jpg", "eventDate": "2026", "sortOrder": 15 }
+]

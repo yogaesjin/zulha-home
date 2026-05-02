@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fbeeb0a5-a661-48dd-937e-81cf9bd768ee",
+    "title": "Super Unchi Power",
+    "description": "Nagnag helps friends discover their hidden strengths with the Super Unchi Power Ring.",
+    "imageUrl": "/images/book-1.png",
+    "publisher": "Sukrim",
+    "publishedYear": 2024,
+    "ageGroup": "4-7",
+    "sortOrder": 1,
+    "purchaseUrl": "https://www.yes24.com/product/goods/138957593"
+  },
+  {
+    "id": "46a195ce-a2ea-4de6-ac6c-807864357f3a",
+    "title": "Mamgochyo Clinic",
+    "description": "Chacha, a cracked cup, comforts hurt and abandoned objects through warm conversation.",
+    "imageUrl": "/images/book-2.png",
+    "publisher": "Bommajung",
+    "publishedYear": 2025,
+    "ageGroup": "3-6",
+    "sortOrder": 2,
+    "purchaseUrl": "https://www.yes24.com/product/goods/146871297"
+  },
+  {
+    "id": "a664b7a2-a346-4af2-9136-119893ed4a65",
+    "title": "Donut-Shooting Superhero",
+    "description": "Duil solves incidents with a quirky power that shoots donuts from their fingers.",
+    "imageUrl": "/images/book-3.png",
+    "publisher": "Bom Sopung",
+    "publishedYear": 2026,
+    "ageGroup": "5-8",
+    "sortOrder": 3,
+    "purchaseUrl": null
+  },
+  {
+    "id": "mandumandu-geureolmandu-2026",
+    "title": "Mandu Mandu, Geureol Mandu",
+    "description": "Grandpa Mamtaeng's Mistake.",
+    "imageUrl": "/images/book-4.png?v=20260426",
+    "publisher": "Jejeui Sup",
+    "publishedYear": 2026,
+    "ageGroup": "4-8",
+    "sortOrder": 4,
+    "purchaseUrl": "https://product.kyobobook.co.kr/detail/S000219790658"
+  }
+]

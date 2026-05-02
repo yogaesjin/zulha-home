@@ -1,10 +1,10 @@
-﻿(function () {
+(function () {
   function q(sel, root) {
     return (root || document).querySelector(sel);
   }
 
   function createEl(tag, className, text) {
-    const el = document.createElement(tag);
+    var el = document.createElement(tag);
     if (className) el.className = className;
     if (typeof text === 'string') el.textContent = text;
     return el;
@@ -21,13 +21,12 @@
       host.id = 'book-mini-games';
     }
 
-    var booksSection = q('#books');
-    if (booksSection && booksSection.parentNode) {
-      var next = booksSection.nextElementSibling;
-      if (next !== host) {
-        booksSection.parentNode.insertBefore(host, booksSection.nextSibling);
+    var footer = document.querySelector('[data-testid="footer"]');
+    if (footer && footer.parentNode) {
+      if (host.parentNode !== footer.parentNode || host.nextSibling !== footer) {
+        footer.parentNode.insertBefore(host, footer);
       }
-    } else if (!host.parentNode) {
+    } else {
       document.body.appendChild(host);
     }
 
@@ -63,6 +62,7 @@
       grid.innerHTML = '';
       var special = new Set();
       while (special.size < 5) special.add(Math.floor(Math.random() * 16));
+
       for (var i = 0; i < 16; i += 1) {
         var cell = createEl('button', 'mg-cell', '❔');
         cell.type = 'button';
@@ -73,7 +73,7 @@
             this.textContent = '✨';
             score += 12;
           } else {
-            this.textContent = '🧻';
+            this.textContent = '💨';
             score -= 4;
           }
           this.disabled = true;
@@ -88,7 +88,7 @@
       clearInterval(timer);
       timer = null;
       start.disabled = false;
-      result.textContent = '종료! 최종 점수: ' + score + '점';
+      result.textContent = '종료! 최종 점수: ' + score;
     }
 
     start.addEventListener('click', function () {
@@ -98,7 +98,7 @@
       running = true;
       scoreText.textContent = '점수 0';
       timeText.textContent = '시간 20초';
-      result.textContent = '반짝 아이콘을 찾아주세요!';
+      result.textContent = '반짝 아이콘을 찾아주세요.';
       start.disabled = true;
       makeBoard();
       timer = setInterval(function () {
@@ -118,7 +118,7 @@
   function renderClinicGame(mount) {
     var wrap = createEl('div', 'mg-game');
     wrap.appendChild(createEl('p', 'mg-game-title', '마음 처방 조합소'));
-    wrap.appendChild(createEl('p', 'mg-line', '차차 좋아질 거야. 상태 + 에너지 + 날씨를 고르면 오늘의 다정한 처방이 나와요.'));
+    wrap.appendChild(createEl('p', 'mg-line', '상태 + 에너지 + 날씨를 고르면 오늘의 다정한 처방이 나와요.'));
 
     var row1 = createEl('div', 'mg-row');
     var row2 = createEl('div', 'mg-row');
@@ -128,7 +128,7 @@
     var energy = '';
     var weather = '';
 
-    var output = createEl('div', 'mg-status', '차차 좋아질 거야. 천천히 세 가지를 골라볼까요?');
+    var output = createEl('div', 'mg-status', '천천히 세 가지를 골라볼까요?');
 
     function makePickRow(row, list, key) {
       list.forEach(function (item) {
@@ -138,13 +138,14 @@
           var buttons = row.querySelectorAll('.mg-choice');
           buttons.forEach(function (b) { b.classList.remove('is-active'); });
           btn.classList.add('is-active');
+
           if (key === 'state') state = item.value;
           if (key === 'energy') energy = item.value;
           if (key === 'weather') weather = item.value;
 
           if (state && energy && weather) {
             output.textContent =
-              '차차 좋아질 거야. 오늘의 처방은 ' + state + ' 마음에 ' + weather + ' 산책, 그리고 ' + energy + ' 리듬의 음악 한 곡이에요.';
+              '오늘의 처방: ' + state + ' 마음에 ' + weather + ' 분위기, 그리고 ' + energy + ' 에너지를 더해보세요.';
           }
         });
         row.appendChild(btn);
@@ -152,33 +153,33 @@
     }
 
     makePickRow(row1, [
-      { label: '🙂 보통', value: '잔잔한' },
-      { label: '😥 우울', value: '따뜻한' },
-      { label: '😡 예민', value: '천천한' },
-      { label: '🤩 신남', value: '유쾌한' }
+      { label: '조금 울적', value: '포근한' },
+      { label: '조금 예민', value: '느긋한' },
+      { label: '많이 지침', value: '천천한' },
+      { label: '은근 설렘', value: '반짝이는' }
     ], 'state');
 
     makePickRow(row2, [
-      { label: '⚡ 고에너지', value: '빠른' },
-      { label: '🪫 저에너지', value: '느린' },
-      { label: '🔋 중간', value: '안정적' }
+      { label: '충전 필요', value: '부드러운' },
+      { label: '힘이 넘침', value: '활기찬' },
+      { label: '중간 정도', value: '안정적인' }
     ], 'energy');
 
     makePickRow(row3, [
-      { label: '☀ 맑음', value: '햇빛' },
-      { label: '🌧 비', value: '빗소리' },
-      { label: '🌙 밤', value: '달빛' }
+      { label: '맑은 날', value: '햇살 같은' },
+      { label: '비 오는 날', value: '빗소리 같은' },
+      { label: '밤의 공기', value: '고요한' }
     ], 'weather');
 
     var randomTip = createEl('button', 'mg-btn mg-btn-sub', '차차 응원 받기');
     randomTip.type = 'button';
     randomTip.addEventListener('click', function () {
       var tips = [
-        '차차 좋아질 거야, 차차 좋아질 거야. 지금도 충분히 잘하고 있어요.',
-        '차차 좋아질 거야. 작은 한 걸음이면 오늘은 충분해요.',
-        '차차 좋아질 거야. 마음의 날씨는 지나가고, 당신은 그대로 빛나요.',
-        '차차 좋아질 거야. 토닥토닥, 지금은 숨을 고르는 시간이에요.',
-        '차차 좋아질 거야. 괜찮아질 때까지 내가 곁에서 다독여줄게요.'
+        '차차 좋아질 거야. 지금도 충분히 잘하고 있어요.',
+        '조금만 쉬어도 마음의 온도가 달라질 수 있어요.',
+        '오늘의 속도로 걸어도 괜찮아요.',
+        '마음은 천천히 고쳐져도 괜찮아요.',
+        '당신만의 리듬을 믿어보세요.'
       ];
       output.textContent = tips[Math.floor(Math.random() * tips.length)];
     });
@@ -194,7 +195,7 @@
   function renderDonutGame(mount) {
     var wrap = createEl('div', 'mg-game');
     wrap.appendChild(createEl('p', 'mg-game-title', '도넛 히어로 챌린지'));
-    wrap.appendChild(createEl('p', 'mg-line', '도넛은 +점수, 모기는 -점수! 15초 최고점 도전.'));
+    wrap.appendChild(createEl('p', 'mg-line', '도넛은 +점수, 모기는 -점수! 15초 최고점에 도전해요.'));
 
     var hud = createEl('div', 'mg-hud');
     var scoreText = createEl('span', 'mg-pill', '점수 0');
@@ -248,7 +249,7 @@
       start.disabled = false;
       donut.style.display = 'none';
       bug.style.display = 'none';
-      status.textContent = '종료! 최종 점수: ' + score + '점';
+      status.textContent = '종료! 최종 점수: ' + score;
     }
 
     start.addEventListener('click', function () {
@@ -263,7 +264,7 @@
       moveTarget(donut);
       moveTarget(bug);
       syncHud();
-      status.textContent = '도넛을 빠르게 눌러주세요!';
+      status.textContent = '도넛을 빠르게 눌러주세요.';
 
       tick = setInterval(function () {
         left -= 1;
@@ -291,7 +292,7 @@
       if (!run) return;
       score -= 8;
       combo = 1;
-      status.textContent = '앗! 모기 맞음';
+      status.textContent = '앗, 모기를 눌렀어요.';
       moveTarget(bug);
       syncHud();
     });
@@ -303,11 +304,97 @@
     mount.appendChild(wrap);
   }
 
+  function renderGeureolGame(mount) {
+    var wrap = createEl('div', 'mg-game mg-game-geureol');
+    wrap.appendChild(createEl('p', 'mg-game-title', '그럴만두 운세 뒤집기'));
+    wrap.appendChild(createEl('p', 'mg-line', '세 장의 만두 카드 중 하나를 골라 오늘의 모험 운을 확인해요. 대성공은 낮은 확률로 나와요!'));
+
+    var badge = createEl('div', 'mg-geureol-badge', '오늘의 운을 골라보세요');
+    var board = createEl('div', 'mg-geureol-board');
+    var output = createEl('div', 'mg-status', '카드를 한 장 눌러보세요.');
+    var retry = createEl('button', 'mg-btn mg-btn-sub', '다시 섞기');
+    retry.type = 'button';
+
+    var revealed = false;
+    var rewards = [];
+
+    function buildDeck() {
+      var pool = [
+        { tier: 'success', icon: '✨', label: '대성공', desc: '그럴 기운 폭발! 오늘은 뭐든 술술 풀릴지도 몰라요.', weight: 1 },
+        { tier: 'good', icon: '🥟', label: '행운', desc: '따끈한 행운 도착! 기분 좋은 일이 생길 확률이 높아요.', weight: 3 },
+        { tier: 'good', icon: '🌈', label: '웃음 운', desc: '엉뚱한 웃음이 터지는 날! 친구들과 즐거운 순간이 찾아와요.', weight: 3 },
+        { tier: 'normal', icon: '🧭', label: '모험 운', desc: '천천히 가도 괜찮아요. 작은 용기가 좋은 방향을 알려줘요.', weight: 5 },
+        { tier: 'normal', icon: '💛', label: '따끈 운', desc: '마음이 몽글몽글해지는 하루! 다정한 한마디가 힘이 돼요.', weight: 5 },
+        { tier: 'oops', icon: '💨', label: '앗차상', desc: '조금 엉뚱한 날! 서두르지 말고 한 번 더 확인하면 괜찮아요.', weight: 3 }
+      ];
+
+      var weighted = [];
+      pool.forEach(function (item) {
+        for (var i = 0; i < item.weight; i += 1) weighted.push(item);
+      });
+
+      rewards = [];
+      while (rewards.length < 3) {
+        rewards.push(weighted[Math.floor(Math.random() * weighted.length)]);
+      }
+      revealed = false;
+    }
+
+    function renderCards() {
+      board.innerHTML = '';
+      rewards.forEach(function (reward, idx) {
+        var card = createEl('button', 'mg-geureol-card');
+        card.type = 'button';
+        card.dataset.idx = String(idx);
+        card.innerHTML =
+          '<span class="mg-geureol-card-mark">?</span>' +
+          '<span class="mg-geureol-card-label">만두 카드</span>';
+
+        card.addEventListener('click', function () {
+          if (revealed) return;
+          revealed = true;
+          var chosen = rewards[idx];
+
+          board.querySelectorAll('.mg-geureol-card').forEach(function (node, cardIdx) {
+            var current = rewards[cardIdx];
+            node.classList.add('is-revealed');
+            if (cardIdx === idx) node.classList.add('is-picked');
+            node.innerHTML =
+              '<span class="mg-geureol-card-mark">' + current.icon + '</span>' +
+              '<span class="mg-geureol-card-label">' + current.label + '</span>';
+          });
+
+          badge.textContent = '결과 공개';
+          output.textContent = chosen.desc;
+        });
+
+        board.appendChild(card);
+      });
+    }
+
+    retry.addEventListener('click', function () {
+      badge.textContent = '오늘의 운을 골라보세요';
+      output.textContent = '카드를 한 장 눌러보세요.';
+      buildDeck();
+      renderCards();
+    });
+
+    buildDeck();
+    renderCards();
+
+    wrap.appendChild(badge);
+    wrap.appendChild(board);
+    wrap.appendChild(retry);
+    wrap.appendChild(output);
+    mount.appendChild(wrap);
+  }
+
   function chooseGame(title, mount) {
     var text = String(title || '');
     if (text.indexOf('슈퍼 똥 파워') !== -1) return renderPoopGame(mount);
     if (text.indexOf('맘고쳐') !== -1) return renderClinicGame(mount);
     if (text.indexOf('도넛') !== -1) return renderDonutGame(mount);
+    if (text.indexOf('그럴만두') !== -1 || text.indexOf('만두만두') !== -1) return renderGeureolGame(mount);
     return renderClinicGame(mount);
   }
 
@@ -347,20 +434,13 @@
         renderGames([
           { title: '슈퍼 똥 파워', imageUrl: '/images/book-1.png', sortOrder: 1 },
           { title: '맘고쳐 한의원', imageUrl: '/images/book-2.png', sortOrder: 2 },
-          { title: '도넛 쏘고 슈퍼 히어로', imageUrl: '/images/book-3.png', sortOrder: 3 }
+          { title: '도넛 쏘고 슈퍼 히어로', imageUrl: '/images/book-3.png', sortOrder: 3 },
+          { title: '만두만두 그럴만두', imageUrl: '/images/book-4.png?v=20260426', sortOrder: 4 }
         ]);
       });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    var tries = 0;
-    var timer = setInterval(function () {
-      tries += 1;
-      var booksSection = q('#books');
-      if (booksSection || tries > 30) {
-        clearInterval(timer);
-        boot();
-      }
-    }, 200);
+    boot();
   });
 })();

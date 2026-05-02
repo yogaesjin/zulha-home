@@ -1,1 +1,57 @@
-﻿[{"id":"6fb4f75d-6f6a-4682-bed9-c891c83c5cf7","title":"토끼의 마법 정원 활동지","description":"색칠하기, 미로 찾기, 글자 쓰기 등 \u0027토끼의 마법 정원\u0027과 함께하는 다양한 활동지예요.","type":"activity","imageUrl":"/images/activity-1.png","linkUrl":null,"lyrics":null,"audioUrl":null,"sortOrder":1},{"id":"9be87209-f538-4545-948b-7f1747585560","title":"곰돌이의 티파티 만들기","description":"종이접기로 나만의 티파티 세트를 만들어보아요! 컵, 접시, 케이크를 직접 만들 수 있어요.","type":"activity","imageUrl":"/images/activity-1.png","linkUrl":null,"lyrics":null,"audioUrl":null,"sortOrder":2},{"id":"mamgochyo-ost-2026","title":"맘고쳐 한의원 OST","description":"\u0027맘고쳐 한의원\u0027 공식 OST","type":"song","imageUrl":"/images/book-2.png","linkUrl":null,"lyrics":"[Hook / Chorus]\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 웃게 될 거야, 웃게 될 거야 (하하하)\n토닥토닥, 살랑살랑 마음이 반짝반짝\n\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 빛이 날 거야, 빛이 날 거야 (라라라)\n작은 말 한마디로 세상은 환하게 웃어\n\n[Verse 1]\n밤 열두 시 불빛 켜지면\n맘고쳐 한의원 열려요\n깨진 컵 차차, 수다와 함께\n마음을 고쳐 주지요\n\n[Chorus 반복]\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 웃게 될 거야, 웃게 될 거야 (하하하)\n토닥토닥, 살랑살랑 마음이 반짝반짝","audioUrl":"/assets/mamgochyo-ost.mp3","sortOrder":3},{"id":"donut-superhero-ost-2026","title":"도넛 쏘고 슈퍼히어로 OST","description":"즐하 작가의 \u0027도넛 쏘고 슈퍼 히어로\u0027 공식 OST","type":"song","imageUrl":"/images/book-3.png","linkUrl":null,"lyrics":"[1절]\n작은 손가락을 동그랗게 그리면\n도넛이 퐁퐁 날아가네\n별볼일 없다 놀리던 재주도\n오늘은 반짝, 빛이 돼요\n\n[후렴]\n도넛! 도넛! 슈퍼히어로!\n나를 지키는 힘이 돼요\n도넛! 도넛! 슈퍼히어로!\n도넛 쏘고 모두 구해요\n\n[2절]\n넘어지고 울어도 괜찮아\n도넛으로 다시 일어나\n쓸모없던 작은 능력이\n나를 빛내줘요\n\n[후렴 반복]\n도넛! 도넛! 슈퍼히어로!\n작은 꿈이 큰 빛이 돼\n도넛! 도넛! 슈퍼히어로!\n도넛 쏘고 슈퍼 히어로!","audioUrl":"/assets/donut-superhero-ost.mp3","sortOrder":4}]
+﻿[
+    {
+        "id":  "6fb4f75d-6f6a-4682-bed9-c891c83c5cf7",
+        "title":  "슈퍼 똥 파워 활동지",
+        "description":  "슈퍼 똥 파워 활동지를 미리보고 PDF로 다운로드하세요.",
+        "type":  "activity",
+        "imageUrl":  "/images/book-1.png",
+        "linkUrl":  "/assets/worksheets/super-ddong-power.pdf",
+        "lyrics":  null,
+        "audioUrl":  null,
+        "sortOrder":  1
+    },
+    {
+        "id":  "9be87209-f538-4545-948b-7f1747585560",
+        "title":  "맘고쳐 한의원 활동지",
+        "description":  "맘고쳐 한의원 활동지를 미리보고 PDF로 다운로드하세요.",
+        "type":  "activity",
+        "imageUrl":  "/images/book-2.png",
+        "linkUrl":  "/assets/worksheets/mamgochyo-worksheet.pdf",
+        "lyrics":  null,
+        "audioUrl":  null,
+        "sortOrder":  2
+    },
+    {
+        "id":  "mamgochyo-ost-2026",
+        "title":  "맘고쳐 한의원 OST",
+        "description":  "'맘고쳐 한의원' 공식 OST",
+        "type":  "song",
+        "imageUrl":  "/images/book-2.png",
+        "linkUrl":  null,
+        "lyrics":  "[Hook / Chorus]\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 웃게 될 거야, 웃게 될 거야 (하하하)\n토닥토닥, 살랑살랑 마음이 반짝반짝\n\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 빛이 날 거야, 빛이 날 거야 (라라라)\n작은 말 한마디로 세상은 환하게 웃어\n\n[Verse 1]\n밤 열두 시 불빛 켜지면\n맘고쳐 한의원 열려요\n깨진 컵 차차, 수다와 함께\n마음을 고쳐 주지요\n\n[Chorus 반복]\n차차 좋아질 거야, 좋아질 거야 (차차차)\n차차 웃게 될 거야, 웃게 될 거야 (하하하)\n토닥토닥, 살랑살랑 마음이 반짝반짝",
+        "audioUrl":  "/assets/mamgochyo-ost.mp3",
+        "sortOrder":  3
+    },
+    {
+        "id":  "donut-superhero-ost-2026",
+        "title":  "도넛 쏘고 슈퍼 히어로 OST",
+        "description":  "즐하 작가의 '도넛 쏘고 슈퍼 히어로' 공식 OST",
+        "type":  "song",
+        "imageUrl":  "/images/book-3.png",
+        "linkUrl":  null,
+        "lyrics":  "[1절]\n작은 손가락을 둥글게 그리면\n도넛이 퐁퐁 날아가네\n별볼일 없다 놀리던 재주도\n오늘은 반짝, 빛이 돼요\n\n[후렴]\n도넛! 도넛! 슈퍼히어로!\n나를 지키는 힘이 돼요\n도넛! 도넛! 슈퍼히어로!\n도넛 쏘고 모두 구해요\n\n[2절]\n넘어지고 울어도 괜찮아\n도넛으로 다시 일어나\n쓸모없던 작은 능력이\n나를 빛내줘요\n\n[후렴 반복]\n도넛! 도넛! 슈퍼히어로!\n작은 꿈이 큰 빛이 돼\n도넛! 도넛! 슈퍼히어로!\n도넛 쏘고 슈퍼 히어로!",
+        "audioUrl":  "/assets/donut-superhero-ost.mp3",
+        "sortOrder":  4
+    },
+    {
+        "id":  "geureolmandu-song-2026",
+        "title":  "그럴 만두 노래",
+        "description":  "Suno 링크로 감상하는 만두만두 그럴만두 노래",
+        "type":  "song",
+        "imageUrl":  "/images/book-4.png?v=20260426",
+        "linkUrl":  "https://suno.com/song/1a0e5950-c2b9-480d-adc9-df03d93eb67f?sh=yGvEUct292TPD4Bf",
+        "lyrics":  "[Verse 1]\n\n그럴 만두, 놀랄 만두 🎵\n엉덩이에 꽉 붙은 만두\n뜨거워도, 웃겨도 😆\n연못 속에 풍덩 만두\n\n[Pre-Chorus]\n\n화날 만두~ 즐길 만두~\n겁내지 말고 웃어줄 만두~\n노래 만두~ 춤출 만두~\n따끈따끈 신난 만두~\n\n[Chorus]\n\n그럴 만두! 만두 만두!\n웃을 만두! 만두 만두!\n따뜻 만두~ 용기 만두~\n세상가장 따끈 만두! 🌈\n\n[Verse 2]\n\n화났다가 웃을 만두\n친구 만나 반가울 만두\n작아져도, 커져도\n언제나 반짝 만두\n\n[Bridge]\n\n울지 말고 힘낼 만두\n사랑하면 충분 만두\n만두 속에 담긴 말\n따뜻하게 전할 만두\n\n[Final Chorus]\n\n그럴 만두! 만두 만두!\n즐길 만두! 만두 만두!\n노래 만두~ 춤추 만두~\n세상가장 따끈 만두! ❤️",
+        "audioUrl":  "/assets/geureolmandu-song.mp3",
+        "sortOrder":  5
+    }
+]

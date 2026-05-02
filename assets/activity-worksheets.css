@@ -1,0 +1,117 @@
+﻿.worksheet-zone {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 224, 102, 0.35), transparent 35%),
+    radial-gradient(circle at 85% 12%, rgba(77, 150, 255, 0.26), transparent 35%),
+    linear-gradient(140deg, rgba(255, 255, 255, 0.96), rgba(255, 247, 238, 0.92));
+  box-shadow: 0 16px 30px rgba(31, 41, 55, 0.12);
+}
+
+.worksheet-zone-head {
+  margin-bottom: 12px;
+}
+
+.worksheet-zone-title {
+  margin: 0;
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.worksheet-zone-sub {
+  margin: 6px 0 0;
+  color: #4b5563;
+  font-size: 0.94rem;
+}
+
+.worksheet-zone-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.worksheet-card {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: linear-gradient(155deg, #ffffff, #fff8ec, #f2f8ff);
+  padding: 14px;
+  box-shadow: 0 10px 20px rgba(31, 41, 55, 0.08);
+}
+
+.worksheet-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.worksheet-desc {
+  margin: 8px 0 12px;
+  font-size: 0.88rem;
+  color: #4b5563;
+  line-height: 1.45;
+}
+
+.worksheet-preview-frame {
+  width: 100%;
+  height: 260px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  margin-bottom: 10px;
+}
+
+.worksheet-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.worksheet-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.worksheet-btn:hover {
+  transform: translateY(-1px);
+}
+
+.worksheet-btn-preview {
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.worksheet-btn-download {
+  color: #ffffff;
+  background: linear-gradient(120deg, #ff7a18, #ff477e, #4d96ff);
+  background-size: 180% 180%;
+  animation: worksheetPulse 6s ease infinite;
+  border: 0;
+}
+
+@keyframes worksheetPulse {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@media (max-width: 768px) {
+  .worksheet-zone {
+    padding: 14px;
+  }
+
+  .worksheet-preview-frame {
+    height: 220px;
+  }
+}

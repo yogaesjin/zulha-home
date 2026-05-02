@@ -1,0 +1,57 @@
+[
+  {
+    "id": "6fb4f75d-6f6a-4682-bed9-c891c83c5cf7",
+    "title": "Super Poop Power Worksheet",
+    "description": "Preview and download the worksheet PDF for Super Poop Power.",
+    "type": "activity",
+    "imageUrl": "/images/book-1.png",
+    "linkUrl": "/assets/worksheets/super-ddong-power.pdf",
+    "lyrics": null,
+    "audioUrl": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "9be87209-f538-4545-948b-7f1747585560",
+    "title": "Mamgochyo Clinic Worksheet",
+    "description": "Preview and download the worksheet PDF for Mamgochyo Clinic.",
+    "type": "activity",
+    "imageUrl": "/images/book-2.png",
+    "linkUrl": "/assets/worksheets/mamgochyo-worksheet.pdf",
+    "lyrics": null,
+    "audioUrl": null,
+    "sortOrder": 2
+  },
+  {
+    "id": "mamgochyo-ost-2026",
+    "title": "Mamgochyo Clinic OST",
+    "description": "Official soundtrack for Mamgochyo Clinic.",
+    "type": "song",
+    "imageUrl": "/images/book-2.png",
+    "linkUrl": null,
+    "lyrics": null,
+    "audioUrl": "/assets/mamgochyo-ost.mp3",
+    "sortOrder": 3
+  },
+  {
+    "id": "donut-superhero-ost-2026",
+    "title": "Donut-Shooting Superhero OST",
+    "description": "Official soundtrack for Donut-Shooting Superhero.",
+    "type": "song",
+    "imageUrl": "/images/book-3.png",
+    "linkUrl": null,
+    "lyrics": null,
+    "audioUrl": "/assets/donut-superhero-ost.mp3",
+    "sortOrder": 4
+  },
+  {
+    "id": "geureolmandu-song-2026",
+    "title": "Geureol Mandu Song",
+    "description": "Listen to the Mandu Mandu, Geureol Mandu song on Suno.",
+    "type": "song",
+    "imageUrl": "/images/book-4.png?v=20260426",
+    "linkUrl": "https://suno.com/song/1a0e5950-c2b9-480d-adc9-df03d93eb67f?sh=yGvEUct292TPD4Bf",
+    "lyrics": "[Verse 1]\n\nGeureol mandu, nollal mandu\nA funny and warm dumpling song.\n\n[Chorus]\n\nGeureol mandu! Mandu mandu!\nThe warmest mandu in the world!",
+    "audioUrl": "/assets/geureolmandu-song.mp3",
+    "sortOrder": 5
+  }
+]

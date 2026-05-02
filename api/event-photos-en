@@ -1,0 +1,17 @@
+[
+  { "id": "lecture-001", "title": "Event Photo 01", "description": "Author event moments", "imageUrl": "/assets/1.jpg", "eventDate": "2026", "sortOrder": 1 },
+  { "id": "lecture-002", "title": "Event Photo 02", "description": "Author event moments", "imageUrl": "/assets/2.jpg", "eventDate": "2026", "sortOrder": 2 },
+  { "id": "lecture-003", "title": "Event Photo 03", "description": "Author event moments", "imageUrl": "/assets/3.jpg", "eventDate": "2026", "sortOrder": 3 },
+  { "id": "lecture-004", "title": "Event Photo 04", "description": "Author event moments", "imageUrl": "/assets/4.jpg", "eventDate": "2026", "sortOrder": 4 },
+  { "id": "lecture-005", "title": "Event Photo 05", "description": "Author event moments", "imageUrl": "/assets/5.jpg", "eventDate": "2026", "sortOrder": 5 },
+  { "id": "lecture-006", "title": "Event Photo 06", "description": "Author event moments", "imageUrl": "/assets/6.jpg", "eventDate": "2026", "sortOrder": 6 },
+  { "id": "lecture-011", "title": "Event Photo 07", "description": "Author event moments", "imageUrl": "/assets/11.jpg", "eventDate": "2026", "sortOrder": 7 },
+  { "id": "lecture-012", "title": "Event Photo 08", "description": "Author event moments", "imageUrl": "/assets/12.jpg", "eventDate": "2026", "sortOrder": 8 },
+  { "id": "lecture-013", "title": "Event Photo 09", "description": "Author event moments", "imageUrl": "/assets/13.jpg", "eventDate": "2026", "sortOrder": 9 },
+  { "id": "lecture-014", "title": "Event Photo 10", "description": "Author event moments", "imageUrl": "/assets/14.jpg", "eventDate": "2026", "sortOrder": 10 },
+  { "id": "lecture-015", "title": "Event Photo 11", "description": "Author event moments", "imageUrl": "/assets/15.jpg", "eventDate": "2026", "sortOrder": 11 },
+  { "id": "lecture-022", "title": "Event Photo 12", "description": "Author event moments", "imageUrl": "/assets/22.jpg", "eventDate": "2026", "sortOrder": 12 },
+  { "id": "lecture-023", "title": "Event Photo 13", "description": "Author event moments", "imageUrl": "/assets/23.jpg", "eventDate": "2026", "sortOrder": 13 },
+  { "id": "lecture-024", "title": "Event Photo 14", "description": "Author event moments", "imageUrl": "/assets/24.jpg", "eventDate": "2026", "sortOrder": 14 },
+  { "id": "lecture-025", "title": "Event Photo 15", "description": "Author event moments", "imageUrl": "/assets/25.jpg", "eventDate": "2026", "sortOrder": 15 }
+]

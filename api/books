@@ -1,1 +1,46 @@
-[{"id": "fbeeb0a5-a661-48dd-937e-81cf9bd768ee", "title": "\uc288\ud37c \ub625 \ud30c\uc6cc", "description": "\uc8fc\uc778\uacf5 \ub099\ub099\uc774\uac00 '\uc288\ud37c \ub625 \ud30c\uc6cc \ubc18\uc9c0'\ub85c \uce5c\uad6c\ub4e4\uc758 \uc228\uc740 \uc7a5\uc810\uacfc \uc7ac\ub2a5\uc744 \ucc3e\uc544 \uc751\uc6d0\ud574 \uc8fc\ub294 \uc774\uc57c\uae30", "imageUrl": "/images/book-1.png", "publisher": "\uc288\ud06c\ub9bc\ubd81", "publishedYear": 2024, "ageGroup": "4~7\uc138", "sortOrder": 1}, {"id": "46a195ce-a2ea-4de6-ac6c-807864357f3a", "title": "\ub9d8\uace0\uccd0 \ud55c\uc758\uc6d0", "description": "\uae68\uc9c4\ucef5 \ucc28\ucc28\uac00 \ubcfc\ud39c \uc218\ub2e4\uc640 \ud568\uaed8 \uc0c1\ucc98\ubc1b\uace0 \ubc84\ub824\uc9c4 \ubb3c\uac74\ub4e4\uc758 \ub9c8\uc74c\uc744 \uace0\uccd0\uc8fc\ub294 \uc774\uc57c\uae30", "imageUrl": "/images/book-2.png", "publisher": "\ubd04\ub9c8\uc911", "publishedYear": 2025, "ageGroup": "3~6\uc138", "sortOrder": 2}, {"id": "a664b7a2-a346-4af2-9136-119893ed4a65", "title": "\ub3c4\ub11b \uc3d8\uace0 \uc288\ud37c \ud788\uc5b4\ub85c", "description": "\ub450\uc77c\uc774\uac00 \uc190\uac00\ub77d\uc5d0\uc11c \ub3c4\ub11b\uc774 \ub098\uc624\ub294 \ucd08\ub2a5\ub825\uc73c\ub85c \uc0ac\uac74\uc744 \ud574\uacb0\ud558\ub294 \uc774\uc57c\uae30", "imageUrl": "/images/book-3.png", "publisher": "\ubd04\uc18c\ud48d", "publishedYear": 2026, "ageGroup": "5~8\uc138", "sortOrder": 3}]
+﻿[
+    {
+        "id":  "fbeeb0a5-a661-48dd-937e-81cf9bd768ee",
+        "title":  "슈퍼 똥 파워",
+        "description":  "주인공 낙낙이가 슈퍼 똥 파워 반지로 친구들의 숨은 장점과 재능을 찾아 응원해 주는 이야기",
+        "imageUrl":  "/images/book-1.png",
+        "publisher":  "슈크림",
+        "publishedYear":  2024,
+        "ageGroup":  "7~12세",
+        "sortOrder":  1,
+        "purchaseUrl":  "https://www.yes24.com/product/goods/138957593"
+    },
+    {
+        "id":  "46a195ce-a2ea-4de6-ac6c-807864357f3a",
+        "title":  "맘고쳐 한의원",
+        "description":  "깨진 컵 차차가 불편 수다와 함께 상처받고 버려진 물건들의 마음을 고쳐주는 이야기",
+        "imageUrl":  "/images/book-2.png",
+        "publisher":  "봄마중",
+        "publishedYear":  2025,
+        "ageGroup":  "7~12세",
+        "sortOrder":  2,
+        "purchaseUrl":  "https://www.yes24.com/product/goods/146871297"
+    },
+    {
+        "id":  "a664b7a2-a346-4af2-9136-119893ed4a65",
+        "title":  "도넛 쏘고 슈퍼 히어로",
+        "description":  "두일이가 손가락에서 도넛이 나오는 초능력으로 사건을 해결하는 이야기",
+        "imageUrl":  "/images/book-3.png",
+        "publisher":  "봄소풍",
+        "publishedYear":  2026,
+        "ageGroup":  "7~12세",
+        "sortOrder":  3,
+        "purchaseUrl":  null
+    },
+    {
+        "id":  "mandumandu-geureolmandu-2026",
+        "title":  "만두만두 그럴만두",
+        "description":  "엉뚱하고 따끈한 만두 요괴 ‘그럴’이 펼치는 유쾌하고도 뭉클한 모험 이야기!",
+        "imageUrl":  "/images/book-4.png?v=20260426",
+        "publisher":  "제제의숲",
+        "publishedYear":  2026,
+        "ageGroup":  "7~13세",
+        "sortOrder":  4,
+        "purchaseUrl":  "https://product.kyobobook.co.kr/detail/S000219790658"
+    }
+]
